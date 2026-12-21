@@ -1,0 +1,7 @@
+interface:
+  display_name: "Presentation Studio 2.0"
+  short_description: "从题目或旧稿完成策划、真实选图、视觉设计、可编辑重建和放映检查"
+  brand_color: "#136F70"
+  default_prompt: "用 $presentation-studio-pro 制作一份关于城市夜间照明的可编辑演示文稿。"
+policy:
+  allow_implicit_invocation: true

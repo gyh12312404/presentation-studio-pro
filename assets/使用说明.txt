@@ -1,0 +1,16 @@
+Presentation Studio 2.0   |   安装与使用
+
+这是供 Codex 读取的技能包。使用者只需要提供题目或文件。联网、图像生成与文件编辑由当前环境提供。
+
+1. 解压后把完整的 presentation-studio-pro 文件夹放到自己的 Codex 技能目录。常见位置为 Windows 的 %USERPROFILE%\.codex\skills 或 macOS、Linux 的 ~/.codex/skills。已有自定义目录时用实际位置。避免多套一层目录。检查 presentation-studio-pro/SKILL.md 存在。已有同名技能先备份。
+2. 新开会话，在技能列表检查名字。若未发现，重启应用后再试。也可以让 Codex 直接阅读解压后的 SKILL.md 并遵照执行。
+3. 输入下列任意一条，把主题换成自己的。可以只写题目。
+
+$presentation-studio-pro 城市为什么比郊区热？
+$presentation-studio-pro 根据附件制作八分钟工程复盘，区分实测和仿真。
+$presentation-studio-pro 做个人答辩，先给两种封面让我选。缺少的真实经历请问我。
+$presentation-studio-pro 优化这份旧稿，保留照片、音乐、备注和跳转。只改第 3 到 6 页。
+
+不需要先安装全部脚本依赖。没有其他制作工具且允许使用 Python 时，跨平台新建可选 python-pptx==1.0.2，PDF 预览可选 PyMuPDF 和 Pillow，Windows 自动化可选 pywin32 和桌面 PowerPoint。详见 references/runtime.md。没有模型权限时无法调用对应生图服务。仅凭题目不能生成真实的个人经历或企业数据。
+
+分享时只转发干净的压缩包。私人项目和讲稿请另存到自己的工作区。

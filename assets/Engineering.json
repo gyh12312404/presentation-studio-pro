@@ -1,0 +1,83 @@
+[
+  {
+    "bg": "112B39", "folioColor":"9BE6D4",
+    "objects": [
+      {
+        "text": "Release readiness",
+        "box": [
+          50,
+          130,
+          855,
+          165
+        ],
+        "size": 50,
+        "font": "Georgia",
+        "color": "FFFFFF",
+        "bold": true
+      },
+      {
+        "text": "Illustrative example   →",
+        "box": [
+          53,
+          370,
+          600,
+          50
+        ],
+        "color": "9BE6D4",
+        "jump": 2
+      }
+    ],
+    "notes": "Fictional example. Release readiness"
+  },
+  {
+    "section": "ENGINEERING",
+    "title": "One test still blocks release",
+    "objects": [
+      {
+        "text": "Repeat the recovery test before deployment.",
+        "box": [
+          46,
+          180,
+          330,
+          200
+        ],
+        "size": 24
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Check",
+            "Result"
+          ],
+          [
+            "Startup",
+            "Pass"
+          ],
+          [
+            "Recovery",
+            "Open"
+          ]
+        ],
+        "box": [
+          420,
+          145,
+          470,
+          260
+        ]
+      },
+      {
+        "text": "Back",
+        "jump": 1,
+        "box": [
+          45,
+          425,
+          140,
+          48
+        ]
+      }
+    ],
+    "notes": "Repeat the recovery test before deployment.",
+    "source": "Fictional example for testing only."
+  }
+]

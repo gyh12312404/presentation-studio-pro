@@ -1,0 +1,79 @@
+[
+  {
+    "bg": "FAFAF6",
+    "objects": [
+      {
+        "text": "Two sensors, one reference",
+        "box": [
+          50,
+          130,
+          855,
+          165
+        ],
+        "size": 50,
+        "font": "Georgia",
+        "color": "102940",
+        "bold": true
+      },
+      {
+        "text": "Illustrative example   →",
+        "box": [
+          53,
+          370,
+          600,
+          50
+        ],
+        "color": "007B73",
+        "jump": 2
+      }
+    ],
+    "notes": "Fictional example. Two sensors, one reference"
+  },
+  {
+    "section": "RESEARCH",
+    "title": "The second reading is closer",
+    "objects": [
+      {
+        "text": "Reference = 10 units. Absolute errors are 2 and 1.",
+        "box": [
+          46,
+          180,
+          330,
+          200
+        ],
+        "size": 24
+      },
+      {
+        "type": "chart",
+        "categories": [
+          "A",
+          "B"
+        ],
+        "series": {
+          "Absolute error": [
+            2,
+            1
+          ]
+        },
+        "box": [
+          420,
+          145,
+          470,
+          260
+        ]
+      },
+      {
+        "text": "Back",
+        "jump": 1,
+        "box": [
+          45,
+          425,
+          140,
+          48
+        ]
+      }
+    ],
+    "notes": "Reference = 10 units. Absolute errors are 2 and 1.",
+    "source": "Fictional example for testing only."
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "bg": "FAFAF6",
+    "objects": [
+      {
+        "text": "The first class I taught",
+        "box": [
+          50,
+          130,
+          855,
+          165
+        ],
+        "size": 50,
+        "font": "Georgia",
+        "color": "102940",
+        "bold": true
+      },
+      {
+        "text": "Illustrative example   →",
+        "box": [
+          53,
+          370,
+          600,
+          50
+        ],
+        "color": "007B73",
+        "jump": 2
+      }
+    ],
+    "notes": "Fictional example. The first class I taught"
+  },
+  {
+    "section": "PERSONAL",
+    "title": "I changed how I asked for feedback",
+    "objects": [
+      {
+        "text": "One anonymous question changed the next lesson.",
+        "box": [
+          46,
+          180,
+          330,
+          200
+        ],
+        "size": 24
+      },
+      {
+        "text": "“Can we try it together first?”",
+        "font": "Georgia",
+        "size": 30,
+        "color": "953B27",
+        "box": [
+          420,
+          145,
+          470,
+          260
+        ]
+      },
+      {
+        "text": "Back",
+        "jump": 1,
+        "box": [
+          45,
+          425,
+          140,
+          48
+        ]
+      }
+    ],
+    "notes": "One anonymous question changed the next lesson.",
+    "source": "Fictional example for testing only."
+  }
+]

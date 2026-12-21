@@ -1,0 +1,185 @@
+[
+  {
+    "objects": [
+      {
+        "text": "How to read\na line chart",
+        "box": [
+          45,
+          118,
+          525,
+          176
+        ],
+        "font": "Georgia",
+        "bold": true,
+        "size": 56
+      },
+      {
+        "text": "A short guide to comparing values over time",
+        "box": [
+          48,
+          324,
+          580,
+          72
+        ],
+        "size": 22,
+        "color": "354F60"
+      },
+      {
+        "type": "line",
+        "box": [
+          560,
+          285,
+          112,
+          -94
+        ],
+        "color": "007B73",
+        "weight": 5
+      },
+      {
+        "type": "line",
+        "box": [
+          672,
+          191,
+          74,
+          36
+        ],
+        "color": "007B73",
+        "weight": 5
+      },
+      {
+        "type": "line",
+        "box": [
+          746,
+          227,
+          139,
+          -114
+        ],
+        "color": "007B73",
+        "weight": 5
+      }
+    ],
+    "notes": "Where would you look first on a line chart? Start with the axes."
+  },
+  {
+    "section": "OVERVIEW",
+    "title": "Two questions to ask",
+    "objects": [
+      {
+        "text": "01     What do the axes measure?",
+        "jump": 3,
+        "box": [
+          48,
+          165,
+          850,
+          68
+        ],
+        "size": 29,
+        "color": "007B73"
+      },
+      {
+        "text": "02     How much did the value change?",
+        "jump": 4,
+        "box": [
+          48,
+          265,
+          850,
+          68
+        ],
+        "size": 29,
+        "color": "102940"
+      }
+    ],
+    "notes": "First check the units. Then compare two observations."
+  },
+  {
+    "section": "01    /    AXES",
+    "title": "Read the labels before the slope",
+    "objects": [
+      {
+        "text": "Time runs from left to right.\nHeight represents visits per day.",
+        "box": [
+          46,
+          182,
+          800,
+          146
+        ],
+        "size": 32
+      },
+      {
+        "text": "Next, compare Monday with Tuesday.",
+        "box": [
+          46,
+          393,
+          830,
+          47
+        ],
+        "size": 21,
+        "color": "007B73",
+        "jump": 4
+      }
+    ],
+    "notes": "We count visits per day. The two days have the same measurement period."
+  },
+  {
+    "section": "02    /    CHANGE",
+    "title": "Visits rose by 20 in one day",
+    "objects": [
+      {
+        "text": "120 − 100 = 20",
+        "box": [
+          46,
+          200,
+          455,
+          75
+        ],
+        "size": 43,
+        "bold": true
+      },
+      {
+        "text": "Back to overview",
+        "box": [
+          46,
+          420,
+          300,
+          36
+        ],
+        "jump": 2,
+        "size": 17,
+        "color": "007B73"
+      },
+      {
+        "type": "line",
+        "box": [
+          520,
+          319,
+          272,
+          -121
+        ],
+        "weight": 4,
+        "color": "007B73"
+      },
+      {
+        "text": "Mon · 100",
+        "box": [
+          466,
+          332,
+          172,
+          45
+        ],
+        "size": 19
+      },
+      {
+        "text": "Tue · 120",
+        "box": [
+          738,
+          151,
+          172,
+          45
+        ],
+        "size": 19
+      }
+    ],
+    "source": "Illustrative data only. Units are visits per day.",
+    "notes": "Tuesday had 120 visits, compared with 100 on Monday. Two points alone do not establish a longer trend."
+  }
+]
